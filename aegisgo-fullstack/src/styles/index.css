@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #B9D9EB;
+  --ink: #1a1a1a;
+  --bg: #ffffff;
+}
+
+body.dark {
+  --bg: #121212;
+  --ink: #e0e0e0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+}
+
+.map-container {
+  height: calc(100vh - 64px);
+  width: 100%;
+}
+
+/* Leaflet Popup Styling */
+.leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  padding: 8px;
+}
+
+.leaflet-popup-tip {
+  display: none;
+}

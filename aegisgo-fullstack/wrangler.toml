@@ -1,0 +1,8 @@
+name = "aegisgo"
+compatibility_date = "2023-12-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "aegisgo-db"
+database_id = "YOUR_D1_DATABASE_ID" # 使用者需在 Cloudflare 控制台建立後填入

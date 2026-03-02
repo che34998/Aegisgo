@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AegisGo - 您的個人安全守護者</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-text">AegisGo</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="btn-icon">🌓</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container grid">
+                <div class="hero-text">
+                    <h1>您的個人安全，<br><span class="highlight">由 AegisGo 守護</span></h1>
+                    <p>AegisGo 是一款結合社群力量與即時數據的安全地圖 App。無論您身在何處，我們都能為您提供最準確的風險警示與安全導航。</p>
+                    <div class="hero-btns">
+                        <button class="btn btn-primary" onclick="welcomeMessage()">立即下載</button>
+                        <button class="btn btn-secondary">了解更多</button>
+                    </div>
+                </div>
+                <div class="hero-mockup">
+                    <div class="phone-frame">
+                        <div id="map-mockup" class="map-container"></div>
+                        <div class="phone-home-indicator"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">主要功能</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🗺️</div>
+                        <h3>即時安全地圖</h3>
+                        <p>視覺化呈現周邊安全等級，綠色代表低風險，紅色代表高風險區域。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚠️</div>
+                        <h3>風險即時警示</h3>
+                        <p>當您進入高風險區域時，系統會立即發送通知，提醒您保持警覺。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>精準地點搜尋</h3>
+                        <p>快速搜尋目的地，並查看該路徑上的安全狀況，規劃最安心的路線。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">聯絡我們</h2>
+                <p>有任何建議或問題嗎？歡迎隨時與我們聯繫。</p>
+                <form class="contact-form">
+                    <input type="email" placeholder="您的電子郵件" required>
+                    <textarea placeholder="您的訊息" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">傳送訊息</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AegisGo Team. All rights reserved.</p>
+            <p>Licensed under the <a href="https://opensource.org/licenses/MIT" target="_blank">MIT License</a>.</p>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

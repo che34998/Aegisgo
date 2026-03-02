@@ -1,0 +1,7 @@
+{
+  "name": "Aegisgo",
+  "description": "A modern travel safety information integration platform providing real-time risk assessments, incident reporting, and emergency assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
